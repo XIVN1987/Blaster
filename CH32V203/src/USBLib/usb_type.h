@@ -16,11 +16,18 @@
 #define NULL ((void *)0)
 #endif
 
+/*
 typedef enum
 {
   FALSE = 0, TRUE  = !FALSE
 }
 bool;
+*/
+
+#include <stdbool.h>
+#define FALSE 0
+#define TRUE  1
+
 
 #endif /* __USB_TYPE_H */
 

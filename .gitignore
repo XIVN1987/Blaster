@@ -1,6 +1,10 @@
+.mrs/
 .settings/
-obj/
-out/
+/*/obj/*
+!/*/obj/*.hex
+
+/*/out/*
+!/*/out/*.hex
 *.uvguix.*
 JLinkLog.txt
 JLinkSettings.ini
@@ -42,7 +46,6 @@ EventRecorderStub.scvd
 *.app
 *.i*86
 *.x86_64
-*.hex
 
 # Debug files
 *.dSYM/
