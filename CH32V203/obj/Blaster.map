@@ -1,0 +1,2189 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a(save-restore.o)
+                              ./src/USBLib/usb_int.o (__riscv_save_6)
+c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a(lib_a-memcpy.o)
+                              ./src/USBUsr/usb_endp.o (memcpy)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 ./src/USBUsr/usb_desc.o
+ .data          0x0000000000000000        0x0 ./src/USBUsr/usb_desc.o
+ .bss           0x0000000000000000        0x0 ./src/USBUsr/usb_desc.o
+ .text          0x0000000000000000        0x0 ./src/USBUsr/usb_endp.o
+ .data          0x0000000000000000        0x0 ./src/USBUsr/usb_endp.o
+ .bss           0x0000000000000000        0x0 ./src/USBUsr/usb_endp.o
+ .text          0x0000000000000000        0x0 ./src/USBUsr/usb_istr.o
+ .data          0x0000000000000000        0x0 ./src/USBUsr/usb_istr.o
+ .bss           0x0000000000000000        0x0 ./src/USBUsr/usb_istr.o
+ .text          0x0000000000000000        0x0 ./src/USBUsr/usb_prop.o
+ .data          0x0000000000000000        0x0 ./src/USBUsr/usb_prop.o
+ .bss           0x0000000000000000        0x0 ./src/USBUsr/usb_prop.o
+ .text          0x0000000000000000        0x0 ./src/USBUsr/usb_pwr.o
+ .data          0x0000000000000000        0x0 ./src/USBUsr/usb_pwr.o
+ .bss           0x0000000000000000        0x0 ./src/USBUsr/usb_pwr.o
+ .text.PowerOff
+                0x0000000000000000       0x18 ./src/USBUsr/usb_pwr.o
+ .text.Enter_LowPowerMode
+                0x0000000000000000        0xc ./src/USBUsr/usb_pwr.o
+ .text          0x0000000000000000        0x0 ./src/USBLib/usb_core.o
+ .data          0x0000000000000000        0x0 ./src/USBLib/usb_core.o
+ .bss           0x0000000000000000        0x0 ./src/USBLib/usb_core.o
+ .text          0x0000000000000000        0x0 ./src/USBLib/usb_init.o
+ .data          0x0000000000000000        0x0 ./src/USBLib/usb_init.o
+ .bss           0x0000000000000000        0x0 ./src/USBLib/usb_init.o
+ .sbss.SaveState
+                0x0000000000000000        0x2 ./src/USBLib/usb_init.o
+ .text          0x0000000000000000        0x0 ./src/USBLib/usb_int.o
+ .data          0x0000000000000000        0x0 ./src/USBLib/usb_int.o
+ .bss           0x0000000000000000        0x0 ./src/USBLib/usb_int.o
+ .text.CTR_HP   0x0000000000000000       0xa8 ./src/USBLib/usb_int.o
+ .text          0x0000000000000000        0x0 ./src/USBLib/usb_mem.o
+ .data          0x0000000000000000        0x0 ./src/USBLib/usb_mem.o
+ .bss           0x0000000000000000        0x0 ./src/USBLib/usb_mem.o
+ .text          0x0000000000000000        0x0 ./src/USBLib/usb_regs.o
+ .data          0x0000000000000000        0x0 ./src/USBLib/usb_regs.o
+ .bss           0x0000000000000000        0x0 ./src/USBLib/usb_regs.o
+ .text.SetCNTR  0x0000000000000000        0xa ./src/USBLib/usb_regs.o
+ .text.GetCNTR  0x0000000000000000        0xe ./src/USBLib/usb_regs.o
+ .text.SetISTR  0x0000000000000000        0xa ./src/USBLib/usb_regs.o
+ .text.GetISTR  0x0000000000000000        0xe ./src/USBLib/usb_regs.o
+ .text.GetFNR   0x0000000000000000        0xe ./src/USBLib/usb_regs.o
+ .text.SetDADDR
+                0x0000000000000000        0xa ./src/USBLib/usb_regs.o
+ .text.GetDADDR
+                0x0000000000000000        0xe ./src/USBLib/usb_regs.o
+ .text.GetBTABLE
+                0x0000000000000000        0xe ./src/USBLib/usb_regs.o
+ .text.SetENDPOINT
+                0x0000000000000000       0x10 ./src/USBLib/usb_regs.o
+ .text.GetENDPOINT
+                0x0000000000000000       0x14 ./src/USBLib/usb_regs.o
+ .text.GetEPType
+                0x0000000000000000       0x14 ./src/USBLib/usb_regs.o
+ .text.SetDouBleBuffEPStall
+                0x0000000000000000       0x30 ./src/USBLib/usb_regs.o
+ .text.GetEPTxStatus
+                0x0000000000000000       0x14 ./src/USBLib/usb_regs.o
+ .text.GetEPRxStatus
+                0x0000000000000000       0x14 ./src/USBLib/usb_regs.o
+ .text.SetEP_KIND
+                0x0000000000000000       0x2a ./src/USBLib/usb_regs.o
+ .text.ClearEP_KIND
+                0x0000000000000000       0x26 ./src/USBLib/usb_regs.o
+ .text.Clear_Status_Out
+                0x0000000000000000       0x26 ./src/USBLib/usb_regs.o
+ .text.Set_Status_Out
+                0x0000000000000000       0x2a ./src/USBLib/usb_regs.o
+ .text.SetEPDoubleBuff
+                0x0000000000000000       0x2a ./src/USBLib/usb_regs.o
+ .text.ClearEPDoubleBuff
+                0x0000000000000000       0x26 ./src/USBLib/usb_regs.o
+ .text.GetTxStallStatus
+                0x0000000000000000       0x1a ./src/USBLib/usb_regs.o
+ .text.GetRxStallStatus
+                0x0000000000000000       0x1c ./src/USBLib/usb_regs.o
+ .text.ClearEP_CTR_RX
+                0x0000000000000000       0x1a ./src/USBLib/usb_regs.o
+ .text.ClearEP_CTR_TX
+                0x0000000000000000       0x1a ./src/USBLib/usb_regs.o
+ .text.ToggleDTOG_RX
+                0x0000000000000000       0x26 ./src/USBLib/usb_regs.o
+ .text.ToggleDTOG_TX
+                0x0000000000000000       0x26 ./src/USBLib/usb_regs.o
+ .text.SetEPAddress
+                0x0000000000000000       0x28 ./src/USBLib/usb_regs.o
+ .text.GetEPAddress
+                0x0000000000000000       0x12 ./src/USBLib/usb_regs.o
+ .text.SetEPCountRxReg
+                0x0000000000000000       0x32 ./src/USBLib/usb_regs.o
+ .text.GetEPTxCount
+                0x0000000000000000       0x22 ./src/USBLib/usb_regs.o
+ .text.SetEPDblBuffAddr
+                0x0000000000000000       0x36 ./src/USBLib/usb_regs.o
+ .text.SetEPDblBuf0Addr
+                0x0000000000000000       0x20 ./src/USBLib/usb_regs.o
+ .text.SetEPDblBuf1Addr
+                0x0000000000000000       0x22 ./src/USBLib/usb_regs.o
+ .text.GetEPDblBuf0Addr
+                0x0000000000000000       0x1c ./src/USBLib/usb_regs.o
+ .text.GetEPDblBuf1Addr
+                0x0000000000000000       0x1e ./src/USBLib/usb_regs.o
+ .text.SetEPDblBuffCount
+                0x0000000000000000       0xec ./src/USBLib/usb_regs.o
+ .text.SetEPDblBuf0Count
+                0x0000000000000000       0x7c ./src/USBLib/usb_regs.o
+ .text.SetEPDblBuf1Count
+                0x0000000000000000       0x7c ./src/USBLib/usb_regs.o
+ .text.GetEPDblBuf0Count
+                0x0000000000000000       0x22 ./src/USBLib/usb_regs.o
+ .text.GetEPDblBuf1Count
+                0x0000000000000000       0x22 ./src/USBLib/usb_regs.o
+ .text.GetEPDblBufDir
+                0x0000000000000000       0x54 ./src/USBLib/usb_regs.o
+ .text.FreeUserBuffer
+                0x0000000000000000       0x5a ./src/USBLib/usb_regs.o
+ .text.ToWord   0x0000000000000000        0x6 ./src/USBLib/usb_regs.o
+ .text          0x0000000000000000        0x0 ./src/USBLib/usb_sil.o
+ .data          0x0000000000000000        0x0 ./src/USBLib/usb_sil.o
+ .bss           0x0000000000000000        0x0 ./src/USBLib/usb_sil.o
+ .text          0x0000000000000000        0x0 ./src/Startup/core_riscv.o
+ .data          0x0000000000000000        0x0 ./src/Startup/core_riscv.o
+ .bss           0x0000000000000000        0x0 ./src/Startup/core_riscv.o
+ .text.__get_MSTATUS
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MSTATUS
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MISA
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MISA
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MIE
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MIE
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MTVEC
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MTVEC
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MSCRATCH
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MSCRATCH
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MEPC
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MEPC
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MCAUSE
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MCAUSE
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MTVAL
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__set_MTVAL
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MVENDORID
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MARCHID
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MIMPID
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_MHARTID
+                0x0000000000000000        0x6 ./src/Startup/core_riscv.o
+ .text.__get_SP
+                0x0000000000000000        0x4 ./src/Startup/core_riscv.o
+ .debug_info    0x0000000000000000      0x3c7 ./src/Startup/core_riscv.o
+ .debug_abbrev  0x0000000000000000       0xe0 ./src/Startup/core_riscv.o
+ .debug_aranges
+                0x0000000000000000       0xc0 ./src/Startup/core_riscv.o
+ .debug_ranges  0x0000000000000000       0xb0 ./src/Startup/core_riscv.o
+ .debug_line    0x0000000000000000      0x50d ./src/Startup/core_riscv.o
+ .debug_str     0x0000000000000000      0x2b1 ./src/Startup/core_riscv.o
+ .comment       0x0000000000000000       0x34 ./src/Startup/core_riscv.o
+ .debug_frame   0x0000000000000000      0x160 ./src/Startup/core_riscv.o
+ .text          0x0000000000000000        0x0 ./src/Startup/startup_ch32v20x_D6.o
+ .data          0x0000000000000000        0x0 ./src/Startup/startup_ch32v20x_D6.o
+ .bss           0x0000000000000000        0x0 ./src/Startup/startup_ch32v20x_D6.o
+ .text          0x0000000000000000        0x0 ./src/Startup/system_ch32v20x.o
+ .data          0x0000000000000000        0x0 ./src/Startup/system_ch32v20x.o
+ .bss           0x0000000000000000        0x0 ./src/Startup/system_ch32v20x.o
+ .text.SystemCoreClockUpdate
+                0x0000000000000000      0x104 ./src/Startup/system_ch32v20x.o
+ .data.AHBPrescTable
+                0x0000000000000000       0x10 ./src/Startup/system_ch32v20x.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_adc.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_adc.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_DeInit
+                0x0000000000000000       0x64 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_Init
+                0x0000000000000000       0x56 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_StructInit
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_Cmd  0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_DMACmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ITConfig
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ResetCalibration
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetResetCalibrationStatus
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_StartCalibration
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetCalibrationStatus
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_SoftwareStartConvCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetSoftwareStartConvStatus
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_DiscModeChannelCountConfig
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_DiscModeCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_RegularChannelConfig
+                0x0000000000000000       0xba ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ExternalTrigConvCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetConversionValue
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetDualModeConversionValue
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_AutoInjectedConvCmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_InjectedDiscModeCmd
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ExternalTrigInjectedConvConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ExternalTrigInjectedConvCmd
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_SoftwareStartInjectedConvCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetSoftwareStartInjectedConvCmdStatus
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_InjectedChannelConfig
+                0x0000000000000000       0x78 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_InjectedSequencerLengthConfig
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_SetInjectedOffset
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetInjectedConversionValue
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_AnalogWatchdogCmd
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_AnalogWatchdogThresholdsConfig
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_AnalogWatchdogSingleChannelConfig
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_TempSensorVrefintCmd
+                0x0000000000000000       0x2c ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetFlagStatus
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ClearFlag
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_GetITStatus
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_ClearITPendingBit
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_adc.o
+ .text.TempSensor_Volt_To_Temper
+                0x0000000000000000       0x2a ./src/Peripheral/ch32v20x_adc.o
+ .text.ADC_BufferCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_adc.o
+ .text.Get_CalibrationValue
+                0x0000000000000000      0x2e6 ./src/Peripheral/ch32v20x_adc.o
+ .debug_info    0x0000000000000000      0xe73 ./src/Peripheral/ch32v20x_adc.o
+ .debug_abbrev  0x0000000000000000      0x270 ./src/Peripheral/ch32v20x_adc.o
+ .debug_loc     0x0000000000000000      0xbd5 ./src/Peripheral/ch32v20x_adc.o
+ .debug_aranges
+                0x0000000000000000      0x150 ./src/Peripheral/ch32v20x_adc.o
+ .debug_ranges  0x0000000000000000      0x140 ./src/Peripheral/ch32v20x_adc.o
+ .debug_line    0x0000000000000000     0x1941 ./src/Peripheral/ch32v20x_adc.o
+ .debug_str     0x0000000000000000      0x827 ./src/Peripheral/ch32v20x_adc.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_adc.o
+ .debug_frame   0x0000000000000000      0x2b8 ./src/Peripheral/ch32v20x_adc.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_bkp.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_bkp.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_DeInit
+                0x0000000000000000       0x24 ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_TamperPinLevelConfig
+                0x0000000000000000       0x2c ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_TamperPinCmd
+                0x0000000000000000       0x2c ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_ITConfig
+                0x0000000000000000       0x2c ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_RTCOutputConfig
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_SetRTCCalibrationValue
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_WriteBackupRegister
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_ReadBackupRegister
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_GetFlagStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_ClearFlag
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_GetITStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_bkp.o
+ .text.BKP_ClearITPendingBit
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_info    0x0000000000000000      0x7d9 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_abbrev  0x0000000000000000      0x195 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_loc     0x0000000000000000       0xd8 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_aranges
+                0x0000000000000000       0x78 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_ranges  0x0000000000000000       0x68 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_line    0x0000000000000000      0x5a4 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_str     0x0000000000000000      0x6b5 ./src/Peripheral/ch32v20x_bkp.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_bkp.o
+ .debug_frame   0x0000000000000000       0xec ./src/Peripheral/ch32v20x_bkp.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_can.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_can.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_DeInit
+                0x0000000000000000       0x56 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_Init
+                0x0000000000000000      0x104 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_FilterInit
+                0x0000000000000000      0x15a ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_StructInit
+                0x0000000000000000       0x2e ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_SlaveStartBank
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_DBGFreeze
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_TTComModeCmd
+                0x0000000000000000       0x5e ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_Transmit
+                0x0000000000000000       0xc2 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_TransmitStatus
+                0x0000000000000000       0x74 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_CancelTransmit
+                0x0000000000000000       0x36 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_Receive
+                0x0000000000000000       0x8c ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_FIFORelease
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_MessagePending
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_OperatingModeRequest
+                0x0000000000000000       0x9c ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_Sleep
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_WakeUp
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_GetLastErrorCode
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_GetReceiveErrorCounter
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_GetLSBTransmitErrorCounter
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_ITConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_GetFlagStatus
+                0x0000000000000000       0x6e ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_ClearFlag
+                0x0000000000000000       0x40 ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_GetITStatus
+                0x0000000000000000      0x10c ./src/Peripheral/ch32v20x_can.o
+ .text.CAN_ClearITPendingBit
+                0x0000000000000000       0xc2 ./src/Peripheral/ch32v20x_can.o
+ .debug_info    0x0000000000000000      0xfda ./src/Peripheral/ch32v20x_can.o
+ .debug_abbrev  0x0000000000000000      0x2d8 ./src/Peripheral/ch32v20x_can.o
+ .debug_loc     0x0000000000000000      0xb97 ./src/Peripheral/ch32v20x_can.o
+ .debug_aranges
+                0x0000000000000000       0xd8 ./src/Peripheral/ch32v20x_can.o
+ .debug_ranges  0x0000000000000000       0xc8 ./src/Peripheral/ch32v20x_can.o
+ .debug_line    0x0000000000000000     0x1bfd ./src/Peripheral/ch32v20x_can.o
+ .debug_str     0x0000000000000000      0x7cb ./src/Peripheral/ch32v20x_can.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_can.o
+ .debug_frame   0x0000000000000000      0x19c ./src/Peripheral/ch32v20x_can.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_crc.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_crc.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_crc.o
+ .text.CRC_ResetDR
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_crc.o
+ .text.CRC_CalcCRC
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_crc.o
+ .text.CRC_CalcBlockCRC
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_crc.o
+ .text.CRC_GetCRC
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_crc.o
+ .text.CRC_SetIDRegister
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_crc.o
+ .text.CRC_GetIDRegister
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_crc.o
+ .debug_info    0x0000000000000000      0x207 ./src/Peripheral/ch32v20x_crc.o
+ .debug_abbrev  0x0000000000000000      0x12e ./src/Peripheral/ch32v20x_crc.o
+ .debug_loc     0x0000000000000000       0x80 ./src/Peripheral/ch32v20x_crc.o
+ .debug_aranges
+                0x0000000000000000       0x48 ./src/Peripheral/ch32v20x_crc.o
+ .debug_ranges  0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_crc.o
+ .debug_line    0x0000000000000000      0x334 ./src/Peripheral/ch32v20x_crc.o
+ .debug_str     0x0000000000000000      0x28b ./src/Peripheral/ch32v20x_crc.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_crc.o
+ .debug_frame   0x0000000000000000       0x70 ./src/Peripheral/ch32v20x_crc.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .text.DBGMCU_GetREVID
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_dbgmcu.o
+ .text.DBGMCU_GetDEVID
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_dbgmcu.o
+ .text.__get_DEBUG_CR
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .text.__set_DEBUG_CR
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .text.DBGMCU_Config
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_info    0x0000000000000000      0x1ee ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_abbrev  0x0000000000000000      0x18e ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_loc     0x0000000000000000       0x68 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_ranges  0x0000000000000000       0x48 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_line    0x0000000000000000      0x300 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_str     0x0000000000000000      0x245 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .debug_frame   0x0000000000000000       0x60 ./src/Peripheral/ch32v20x_dbgmcu.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_dma.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_dma.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_DeInit
+                0x0000000000000000       0xf2 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_Init
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_StructInit
+                0x0000000000000000       0x2e ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_Cmd  0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_ITConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_SetCurrDataCounter
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_GetCurrDataCounter
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_GetFlagStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_ClearFlag
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_GetITStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_dma.o
+ .text.DMA_ClearITPendingBit
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_dma.o
+ .debug_info    0x0000000000000000      0x485 ./src/Peripheral/ch32v20x_dma.o
+ .debug_abbrev  0x0000000000000000      0x1c4 ./src/Peripheral/ch32v20x_dma.o
+ .debug_loc     0x0000000000000000      0x1a8 ./src/Peripheral/ch32v20x_dma.o
+ .debug_aranges
+                0x0000000000000000       0x70 ./src/Peripheral/ch32v20x_dma.o
+ .debug_ranges  0x0000000000000000       0x60 ./src/Peripheral/ch32v20x_dma.o
+ .debug_line    0x0000000000000000      0x760 ./src/Peripheral/ch32v20x_dma.o
+ .debug_str     0x0000000000000000      0x403 ./src/Peripheral/ch32v20x_dma.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_dma.o
+ .debug_frame   0x0000000000000000       0xc0 ./src/Peripheral/ch32v20x_dma.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_exti.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_exti.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_exti.o
+ .text.EXTI_DeInit
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_exti.o
+ .text.EXTI_StructInit
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_exti.o
+ .text.EXTI_GenerateSWInterrupt
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_exti.o
+ .text.EXTI_GetFlagStatus
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_exti.o
+ .text.EXTI_ClearFlag
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_exti.o
+ .text.EXTI_GetITStatus
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_exti.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_flash.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_flash.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_Unlock
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_UnlockBank1
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_Lock
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_LockBank1
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetUserOptionByte
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetWriteProtectionOptionByte
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetReadOutProtectionStatus
+                0x0000000000000000        0xc ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ITConfig
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetFlagStatus
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ClearFlag
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetStatus
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetBank1Status
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_WaitForLastOperation
+                0x0000000000000000       0x3e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ErasePage
+                0x0000000000000000       0x4e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_EraseAllPages
+                0x0000000000000000       0x4a ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_EraseOptionBytes
+                0x0000000000000000      0x116 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ProgramWord
+                0x0000000000000000       0x7a ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ProgramHalfWord
+                0x0000000000000000       0x4c ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ProgramOptionByteData
+                0x0000000000000000      0x140 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_EnableWriteProtection
+                0x0000000000000000      0x140 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ReadOutProtection
+                0x0000000000000000      0x132 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_UserOptionByteConfig
+                0x0000000000000000      0x12e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_WaitForLastBank1Operation
+                0x0000000000000000       0x3e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_EraseAllBank1Pages
+                0x0000000000000000       0x4a ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_Unlock_Fast
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_Lock_Fast
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ErasePage_Fast
+                0x0000000000000000       0x36 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_EraseBlock_32K_Fast
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_EraseBlock_64K_Fast
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_ProgramPage_Fast
+                0x0000000000000000       0x66 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_Access_Clock_Cfg
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_Enhance_Mode
+                0x0000000000000000       0x2e ./src/Peripheral/ch32v20x_flash.o
+ .text.FLASH_GetMACAddress
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_flash.o
+ .debug_info    0x0000000000000000      0xb63 ./src/Peripheral/ch32v20x_flash.o
+ .debug_abbrev  0x0000000000000000      0x265 ./src/Peripheral/ch32v20x_flash.o
+ .debug_loc     0x0000000000000000      0x881 ./src/Peripheral/ch32v20x_flash.o
+ .debug_aranges
+                0x0000000000000000      0x120 ./src/Peripheral/ch32v20x_flash.o
+ .debug_ranges  0x0000000000000000      0x110 ./src/Peripheral/ch32v20x_flash.o
+ .debug_line    0x0000000000000000     0x1df7 ./src/Peripheral/ch32v20x_flash.o
+ .debug_str     0x0000000000000000      0x6a5 ./src/Peripheral/ch32v20x_flash.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_flash.o
+ .debug_frame   0x0000000000000000      0x318 ./src/Peripheral/ch32v20x_flash.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_gpio.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_gpio.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_DeInit
+                0x0000000000000000       0xd2 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_AFIODeInit
+                0x0000000000000000       0x28 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_StructInit
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_ReadInputData
+                0x0000000000000000       0x28 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_ReadOutputDataBit
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_ReadOutputData
+                0x0000000000000000       0x28 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_SetBits
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_ResetBits
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_Write
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_PinLockConfig
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_EventOutputConfig
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_EventOutputCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_PinRemapConfig
+                0x0000000000000000      0x10a ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_EXTILineConfig
+                0x0000000000000000       0x44 ./src/Peripheral/ch32v20x_gpio.o
+ .text.GPIO_ETH_MediaInterfaceConfig
+                0x0000000000000000       0x24 ./src/Peripheral/ch32v20x_gpio.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_i2c.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_i2c.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_DeInit
+                0x0000000000000000       0x56 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_Init
+                0x0000000000000000      0x10e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_StructInit
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_Cmd  0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_DMACmd
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_DMALastTransferCmd
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GenerateSTART
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GenerateSTOP
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_AcknowledgeConfig
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_OwnAddress2Config
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_DualAddressCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GeneralCallCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_ITConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_SendData
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_ReceiveData
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_Send7bitAddress
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_ReadRegister
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_SoftwareResetCmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_NACKPositionConfig
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_SMBusAlertConfig
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_TransmitPEC
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_PECPositionConfig
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_CalculatePEC
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GetPEC
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_ARPCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_StretchClockCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_FastModeDutyCycleConfig
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_CheckEvent
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GetLastEvent
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GetFlagStatus
+                0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_ClearFlag
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_GetITStatus
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_i2c.o
+ .text.I2C_ClearITPendingBit
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_info    0x0000000000000000      0xc0b ./src/Peripheral/ch32v20x_i2c.o
+ .debug_abbrev  0x0000000000000000      0x218 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_loc     0x0000000000000000      0x753 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_aranges
+                0x0000000000000000      0x120 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_ranges  0x0000000000000000      0x110 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_line    0x0000000000000000     0x1001 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_str     0x0000000000000000      0x6f0 ./src/Peripheral/ch32v20x_i2c.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_i2c.o
+ .debug_frame   0x0000000000000000      0x25c ./src/Peripheral/ch32v20x_i2c.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_iwdg.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_iwdg.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_iwdg.o
+ .text.IWDG_WriteAccessCmd
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_iwdg.o
+ .text.IWDG_SetPrescaler
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_iwdg.o
+ .text.IWDG_SetReload
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_iwdg.o
+ .text.IWDG_ReloadCounter
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_iwdg.o
+ .text.IWDG_Enable
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_iwdg.o
+ .text.IWDG_GetFlagStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_info    0x0000000000000000      0x206 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_abbrev  0x0000000000000000      0x148 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_loc     0x0000000000000000       0x68 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_aranges
+                0x0000000000000000       0x48 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_ranges  0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_line    0x0000000000000000      0x304 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_str     0x0000000000000000      0x2af ./src/Peripheral/ch32v20x_iwdg.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_iwdg.o
+ .debug_frame   0x0000000000000000       0x70 ./src/Peripheral/ch32v20x_iwdg.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_misc.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_misc.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_misc.o
+ .text.NVIC_PriorityGroupConfig
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_misc.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_opa.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_opa.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_opa.o
+ .text.OPA_DeInit
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_opa.o
+ .text.OPA_Init
+                0x0000000000000000       0x36 ./src/Peripheral/ch32v20x_opa.o
+ .text.OPA_StructInit
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_opa.o
+ .text.OPA_Cmd  0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_opa.o
+ .debug_info    0x0000000000000000      0x27a ./src/Peripheral/ch32v20x_opa.o
+ .debug_abbrev  0x0000000000000000      0x130 ./src/Peripheral/ch32v20x_opa.o
+ .debug_loc     0x0000000000000000       0x6f ./src/Peripheral/ch32v20x_opa.o
+ .debug_aranges
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_opa.o
+ .debug_ranges  0x0000000000000000       0x28 ./src/Peripheral/ch32v20x_opa.o
+ .debug_line    0x0000000000000000      0x3bb ./src/Peripheral/ch32v20x_opa.o
+ .debug_str     0x0000000000000000      0x2cb ./src/Peripheral/ch32v20x_opa.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_opa.o
+ .debug_frame   0x0000000000000000       0x50 ./src/Peripheral/ch32v20x_opa.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_pwr.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_pwr.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_DeInit
+                0x0000000000000000       0x2c ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_BackupAccessCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_PVDCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_PVDLevelConfig
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_WakeUpPinCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTOPMode
+                0x0000000000000000       0x70 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTANDBYMode
+                0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_GetFlagStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_ClearFlag
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTANDBYMode_RAM
+                0x0000000000000000       0x2e ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTANDBYMode_RAM_LV
+                0x0000000000000000       0x30 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTANDBYMode_RAM_VBAT_EN
+                0x0000000000000000       0x30 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTANDBYMode_RAM_LV_VBAT_EN
+                0x0000000000000000       0x30 ./src/Peripheral/ch32v20x_pwr.o
+ .text.PWR_EnterSTOPMode_RAM_LV
+                0x0000000000000000       0x76 ./src/Peripheral/ch32v20x_pwr.o
+ .debug_info    0x0000000000000000      0x6f4 ./src/Peripheral/ch32v20x_pwr.o
+ .debug_abbrev  0x0000000000000000      0x29c ./src/Peripheral/ch32v20x_pwr.o
+ .debug_loc     0x0000000000000000      0x289 ./src/Peripheral/ch32v20x_pwr.o
+ .debug_aranges
+                0x0000000000000000       0x88 ./src/Peripheral/ch32v20x_pwr.o
+ .debug_ranges  0x0000000000000000       0x78 ./src/Peripheral/ch32v20x_pwr.o
+ .debug_line    0x0000000000000000      0x9af ./src/Peripheral/ch32v20x_pwr.o
+ .debug_str     0x0000000000000000      0x45d ./src/Peripheral/ch32v20x_pwr.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_pwr.o
+ .debug_frame   0x0000000000000000       0xfc ./src/Peripheral/ch32v20x_pwr.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_rcc.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_rcc.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_DeInit
+                0x0000000000000000       0x42 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_HSEConfig
+                0x0000000000000000       0x48 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_AdjustHSICalibrationValue
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_HSICmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_PLLConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_PLLCmd
+                0x0000000000000000       0x24 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_SYSCLKConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_GetSYSCLKSource
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_HCLKConfig
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_PCLK1Config
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_PCLK2Config
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ITConfig
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ADCCLKConfig
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_LSEConfig
+                0x0000000000000000       0x32 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_LSICmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_RTCCLKConfig
+                0x0000000000000000        0xc ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_RTCCLKCmd
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_GetClocksFreq
+                0x0000000000000000      0x10e ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_AHBPeriphClockCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_APB2PeriphResetCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_APB1PeriphResetCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_BackupResetCmd
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ClockSecuritySystemCmd
+                0x0000000000000000       0x24 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_MCOConfig
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_GetFlagStatus
+                0x0000000000000000       0x2e ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_WaitForHSEStartUp
+                0x0000000000000000       0x42 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ClearFlag
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_GetITStatus
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ClearITPendingBit
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ADCCLKADJcmd
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_rcc.o
+ .text.RCC_ETHDIVConfig
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_rcc.o
+ .data.APBAHBPrescTable
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_rcc.o
+ .sdata.ADCPrescTable
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_rcc.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_rtc.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_rtc.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_ITConfig
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_EnterConfigMode
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_ExitConfigMode
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_GetCounter
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_SetCounter
+                0x0000000000000000       0x36 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_SetPrescaler
+                0x0000000000000000       0x38 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_SetAlarm
+                0x0000000000000000       0x36 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_GetDivider
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_WaitForLastTask
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_WaitForSynchro
+                0x0000000000000000       0x24 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_GetFlagStatus
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_ClearFlag
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_GetITStatus
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_rtc.o
+ .text.RTC_ClearITPendingBit
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_rtc.o
+ .debug_info    0x0000000000000000      0x4af ./src/Peripheral/ch32v20x_rtc.o
+ .debug_abbrev  0x0000000000000000      0x191 ./src/Peripheral/ch32v20x_rtc.o
+ .debug_loc     0x0000000000000000      0x281 ./src/Peripheral/ch32v20x_rtc.o
+ .debug_aranges
+                0x0000000000000000       0x88 ./src/Peripheral/ch32v20x_rtc.o
+ .debug_ranges  0x0000000000000000       0x78 ./src/Peripheral/ch32v20x_rtc.o
+ .debug_line    0x0000000000000000      0x66a ./src/Peripheral/ch32v20x_rtc.o
+ .debug_str     0x0000000000000000      0x3fc ./src/Peripheral/ch32v20x_rtc.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_rtc.o
+ .debug_frame   0x0000000000000000      0x114 ./src/Peripheral/ch32v20x_rtc.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_spi.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_spi.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_DeInit
+                0x0000000000000000       0x58 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_Init
+                0x0000000000000000       0x3e ./src/Peripheral/ch32v20x_spi.o
+ .text.I2S_Init
+                0x0000000000000000       0xe0 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_StructInit
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_spi.o
+ .text.I2S_StructInit
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_Cmd  0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_spi.o
+ .text.I2S_Cmd  0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_ITConfig
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_DMACmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_SendData
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_ReceiveData
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_NSSInternalSoftwareConfig
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_SSOutputCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_DataSizeConfig
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_TransmitCRC
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_CalculateCRC
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_GetCRC
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_GetCRCPolynomial
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_BiDirectionalLineConfig
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_GetFlagStatus
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_ClearFlag
+                0x0000000000000000        0xc ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_GetITStatus
+                0x0000000000000000       0x2a ./src/Peripheral/ch32v20x_spi.o
+ .text.SPI_I2S_ClearITPendingBit
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_spi.o
+ .debug_info    0x0000000000000000      0xa10 ./src/Peripheral/ch32v20x_spi.o
+ .debug_abbrev  0x0000000000000000      0x1f6 ./src/Peripheral/ch32v20x_spi.o
+ .debug_loc     0x0000000000000000      0x5f1 ./src/Peripheral/ch32v20x_spi.o
+ .debug_aranges
+                0x0000000000000000       0xd0 ./src/Peripheral/ch32v20x_spi.o
+ .debug_ranges  0x0000000000000000       0xc0 ./src/Peripheral/ch32v20x_spi.o
+ .debug_line    0x0000000000000000      0xbdf ./src/Peripheral/ch32v20x_spi.o
+ .debug_str     0x0000000000000000      0x69f ./src/Peripheral/ch32v20x_spi.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_spi.o
+ .debug_frame   0x0000000000000000      0x1ac ./src/Peripheral/ch32v20x_spi.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_tim.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_tim.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_tim.o
+ .text.TI1_Config
+                0x0000000000000000       0x78 ./src/Peripheral/ch32v20x_tim.o
+ .text.TI2_Config
+                0x0000000000000000       0x8c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_DeInit
+                0x0000000000000000       0xd0 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_TimeBaseInit
+                0x0000000000000000       0x94 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC1Init
+                0x0000000000000000       0x6c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC2Init
+                0x0000000000000000       0x94 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC3Init
+                0x0000000000000000       0x92 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC4Init
+                0x0000000000000000       0x6e ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_BDTRConfig
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_TimeBaseStructInit
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OCStructInit
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ICStructInit
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_BDTRStructInit
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_Cmd  0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_CtrlPWMOutputs
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ITConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GenerateEvent
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_DMAConfig
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_DMACmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_InternalClockConfig
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ITRxExternalClockConfig
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_TIxExternalClockConfig
+                0x0000000000000000       0x4a ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ETRConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ETRClockMode1Config
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ETRClockMode2Config
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_PrescalerConfig
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_CounterModeConfig
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectInputTrigger
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_EncoderInterfaceConfig
+                0x0000000000000000       0x3c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ForcedOC1Config
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ForcedOC2Config
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ForcedOC3Config
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ForcedOC4Config
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ARRPreloadConfig
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectCOM
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectCCDMA
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_CCPreloadControl
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC1PreloadConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC2PreloadConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC3PreloadConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC4PreloadConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC1FastConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC2FastConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC3FastConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC4FastConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ClearOC1Ref
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ClearOC2Ref
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ClearOC3Ref
+                0x0000000000000000       0x10 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ClearOC4Ref
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC1PolarityConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC1NPolarityConfig
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC2PolarityConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC2NPolarityConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC3PolarityConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC3NPolarityConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_OC4PolarityConfig
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_CCxCmd
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_CCxNCmd
+                0x0000000000000000       0x20 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectOCxM
+                0x0000000000000000       0x54 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_UpdateDisableConfig
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_UpdateRequestConfig
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectHallSensor
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectOnePulseMode
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectOutputTrigger
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectSlaveMode
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SelectMasterSlaveMode
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetCounter
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetAutoreload
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetCompare1
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetCompare2
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetCompare3
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetCompare4
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetIC1Prescaler
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetIC2Prescaler
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_PWMIConfig
+                0x0000000000000000       0x92 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetIC3Prescaler
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetIC4Prescaler
+                0x0000000000000000       0x1a ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ICInit
+                0x0000000000000000      0x18e ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_SetClockDivision
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetCapture1
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetCapture2
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetCapture3
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetCapture4
+                0x0000000000000000        0x6 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetCounter
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetPrescaler
+                0x0000000000000000        0x4 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetFlagStatus
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ClearFlag
+                0x0000000000000000        0xc ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_GetITStatus
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_tim.o
+ .text.TIM_ClearITPendingBit
+                0x0000000000000000        0xc ./src/Peripheral/ch32v20x_tim.o
+ .debug_info    0x0000000000000000     0x2155 ./src/Peripheral/ch32v20x_tim.o
+ .debug_abbrev  0x0000000000000000      0x2e4 ./src/Peripheral/ch32v20x_tim.o
+ .debug_loc     0x0000000000000000     0x1b4a ./src/Peripheral/ch32v20x_tim.o
+ .debug_aranges
+                0x0000000000000000      0x2e0 ./src/Peripheral/ch32v20x_tim.o
+ .debug_ranges  0x0000000000000000      0x2e8 ./src/Peripheral/ch32v20x_tim.o
+ .debug_line    0x0000000000000000     0x2d82 ./src/Peripheral/ch32v20x_tim.o
+ .debug_str     0x0000000000000000      0xe8b ./src/Peripheral/ch32v20x_tim.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_tim.o
+ .debug_frame   0x0000000000000000      0x608 ./src/Peripheral/ch32v20x_tim.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_usart.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_usart.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_DeInit
+                0x0000000000000000       0xb4 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_Init
+                0x0000000000000000       0xe2 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_StructInit
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ClockInit
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ClockStructInit
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_Cmd
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ITConfig
+                0x0000000000000000       0x3c ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_DMACmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SetAddress
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_WakeUpConfig
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ReceiverWakeUpCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_LINBreakDetectLengthConfig
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_LINCmd
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SendData
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ReceiveData
+                0x0000000000000000        0x8 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SendBreak
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SetGuardTime
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SetPrescaler
+                0x0000000000000000       0x18 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SmartCardCmd
+                0x0000000000000000       0x1e ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_SmartCardNACKCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_HalfDuplexCmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_OverSampling8Cmd
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_OneBitMethodCmd
+                0x0000000000000000       0x22 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_IrDAConfig
+                0x0000000000000000       0x16 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_IrDACmd
+                0x0000000000000000       0x1c ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_GetFlagStatus
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ClearFlag
+                0x0000000000000000        0xc ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_GetITStatus
+                0x0000000000000000       0x44 ./src/Peripheral/ch32v20x_usart.o
+ .text.USART_ClearITPendingBit
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_usart.o
+ .debug_info    0x0000000000000000      0xb4b ./src/Peripheral/ch32v20x_usart.o
+ .debug_abbrev  0x0000000000000000      0x1f6 ./src/Peripheral/ch32v20x_usart.o
+ .debug_loc     0x0000000000000000      0x768 ./src/Peripheral/ch32v20x_usart.o
+ .debug_aranges
+                0x0000000000000000      0x100 ./src/Peripheral/ch32v20x_usart.o
+ .debug_ranges  0x0000000000000000       0xf0 ./src/Peripheral/ch32v20x_usart.o
+ .debug_line    0x0000000000000000      0xec0 ./src/Peripheral/ch32v20x_usart.o
+ .debug_str     0x0000000000000000      0x727 ./src/Peripheral/ch32v20x_usart.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_usart.o
+ .debug_frame   0x0000000000000000      0x204 ./src/Peripheral/ch32v20x_usart.o
+ .text          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_wwdg.o
+ .data          0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_wwdg.o
+ .bss           0x0000000000000000        0x0 ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_DeInit
+                0x0000000000000000       0x2e ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_SetPrescaler
+                0x0000000000000000       0x14 ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_SetWindowValue
+                0x0000000000000000       0x26 ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_EnableIT
+                0x0000000000000000       0x12 ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_SetCounter
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_Enable
+                0x0000000000000000        0xe ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_GetFlagStatus
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_wwdg.o
+ .text.WWDG_ClearFlag
+                0x0000000000000000        0xa ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_info    0x0000000000000000      0x279 ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_abbrev  0x0000000000000000      0x163 ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_loc     0x0000000000000000       0xae ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_aranges
+                0x0000000000000000       0x58 ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_ranges  0x0000000000000000       0x48 ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_line    0x0000000000000000      0x41d ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_str     0x0000000000000000      0x2c2 ./src/Peripheral/ch32v20x_wwdg.o
+ .comment       0x0000000000000000       0x34 ./src/Peripheral/ch32v20x_wwdg.o
+ .debug_frame   0x0000000000000000       0xa4 ./src/Peripheral/ch32v20x_wwdg.o
+ .text          0x0000000000000000        0x0 ./src/blaster_port.o
+ .data          0x0000000000000000        0x0 ./src/blaster_port.o
+ .bss           0x0000000000000000        0x0 ./src/blaster_port.o
+ .text          0x0000000000000000        0x0 ./src/main.o
+ .data          0x0000000000000000        0x0 ./src/main.o
+ .bss           0x0000000000000000        0x0 ./src/main.o
+ .text          0x0000000000000000        0x0 ./core/blaster.o
+ .data          0x0000000000000000        0x0 ./core/blaster.o
+ .bss           0x0000000000000000        0x0 ./core/blaster.o
+ .text          0x0000000000000000        0x0 ./core/ft245rom.o
+ .data          0x0000000000000000        0x0 ./core/ft245rom.o
+ .bss           0x0000000000000000        0x0 ./core/ft245rom.o
+ .text          0x0000000000000000        0x0 ./core/ringbuf.o
+ .data          0x0000000000000000        0x0 ./core/ringbuf.o
+ .bss           0x0000000000000000        0x0 ./core/ringbuf.o
+ .text.ringbuf_put
+                0x0000000000000000       0x66 ./core/ringbuf.o
+ .data          0x0000000000000000        0x0 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a(save-restore.o)
+ .bss           0x0000000000000000        0x0 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a(save-restore.o)
+ .eh_frame      0x0000000000000000       0xf8 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a(save-restore.o)
+ .text          0x0000000000000000        0x0 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a(lib_a-memcpy.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000000000000 0x0000000000008000 xr
+RAM              0x0000000020000000 0x0000000000002800 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ./src/USBUsr/usb_desc.o
+LOAD ./src/USBUsr/usb_endp.o
+LOAD ./src/USBUsr/usb_istr.o
+LOAD ./src/USBUsr/usb_prop.o
+LOAD ./src/USBUsr/usb_pwr.o
+LOAD ./src/USBLib/usb_core.o
+LOAD ./src/USBLib/usb_init.o
+LOAD ./src/USBLib/usb_int.o
+LOAD ./src/USBLib/usb_mem.o
+LOAD ./src/USBLib/usb_regs.o
+LOAD ./src/USBLib/usb_sil.o
+LOAD ./src/Startup/core_riscv.o
+LOAD ./src/Startup/startup_ch32v20x_D6.o
+LOAD ./src/Startup/system_ch32v20x.o
+LOAD ./src/Peripheral/ch32v20x_adc.o
+LOAD ./src/Peripheral/ch32v20x_bkp.o
+LOAD ./src/Peripheral/ch32v20x_can.o
+LOAD ./src/Peripheral/ch32v20x_crc.o
+LOAD ./src/Peripheral/ch32v20x_dbgmcu.o
+LOAD ./src/Peripheral/ch32v20x_dma.o
+LOAD ./src/Peripheral/ch32v20x_exti.o
+LOAD ./src/Peripheral/ch32v20x_flash.o
+LOAD ./src/Peripheral/ch32v20x_gpio.o
+LOAD ./src/Peripheral/ch32v20x_i2c.o
+LOAD ./src/Peripheral/ch32v20x_iwdg.o
+LOAD ./src/Peripheral/ch32v20x_misc.o
+LOAD ./src/Peripheral/ch32v20x_opa.o
+LOAD ./src/Peripheral/ch32v20x_pwr.o
+LOAD ./src/Peripheral/ch32v20x_rcc.o
+LOAD ./src/Peripheral/ch32v20x_rtc.o
+LOAD ./src/Peripheral/ch32v20x_spi.o
+LOAD ./src/Peripheral/ch32v20x_tim.o
+LOAD ./src/Peripheral/ch32v20x_usart.o
+LOAD ./src/Peripheral/ch32v20x_wwdg.o
+LOAD ./src/blaster_port.o
+LOAD ./src/main.o
+LOAD ./core/blaster.o
+LOAD ./core/ft245rom.o
+LOAD ./core/ringbuf.o
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libm.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libc_nano.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a
+START GROUP
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libc_nano.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libnosys.a
+END GROUP
+START GROUP
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libc_nano.a
+LOAD c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libnosys.a
+END GROUP
+                0x0000000000001000                __stack_size = 0x1000
+                [!provide]                        PROVIDE (_stack_size = __stack_size)
+
+.init           0x0000000000000000       0x38
+                0x0000000000000000                _sinit = .
+                0x0000000000000000                . = ALIGN (0x4)
+ *(SORT_NONE(.init))
+ .init          0x0000000000000000       0x38 ./src/Startup/startup_ch32v20x_D6.o
+                0x0000000000000000                _start
+                0x0000000000000038                . = ALIGN (0x4)
+                0x0000000000000038                _einit = .
+
+.vector         0x0000000000000038      0x108
+ *(.vector)
+ .vector        0x0000000000000038       0xfc ./src/Startup/startup_ch32v20x_D6.o
+                0x0000000000000140                . = ALIGN (0x40)
+ *fill*         0x0000000000000134        0xc 
+
+.text           0x0000000000000140     0x29c8
+                0x0000000000000140                . = ALIGN (0x4)
+ *(.text)
+ .text          0x0000000000000140       0x60 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32\libgcc.a(save-restore.o)
+                0x0000000000000140                __riscv_save_12
+                0x0000000000000148                __riscv_save_9
+                0x0000000000000148                __riscv_save_11
+                0x0000000000000148                __riscv_save_10
+                0x0000000000000148                __riscv_save_8
+                0x0000000000000156                __riscv_save_4
+                0x0000000000000156                __riscv_save_6
+                0x0000000000000156                __riscv_save_5
+                0x0000000000000156                __riscv_save_7
+                0x0000000000000170                __riscv_save_3
+                0x0000000000000170                __riscv_save_2
+                0x0000000000000170                __riscv_save_1
+                0x0000000000000170                __riscv_save_0
+                0x000000000000017c                __riscv_restore_12
+                0x0000000000000180                __riscv_restore_11
+                0x0000000000000180                __riscv_restore_9
+                0x0000000000000180                __riscv_restore_10
+                0x0000000000000180                __riscv_restore_8
+                0x000000000000018a                __riscv_restore_5
+                0x000000000000018a                __riscv_restore_7
+                0x000000000000018a                __riscv_restore_6
+                0x000000000000018a                __riscv_restore_4
+                0x0000000000000194                __riscv_restore_3
+                0x0000000000000194                __riscv_restore_0
+                0x0000000000000194                __riscv_restore_2
+                0x0000000000000194                __riscv_restore_1
+ *(.text.*)
+ .text.EP2_OUT_Callback
+                0x00000000000001a0       0x1e ./src/USBUsr/usb_endp.o
+                0x00000000000001a0                EP2_OUT_Callback
+ .text.blaster_usbrecv_hw
+                0x00000000000001be       0x1c ./src/USBUsr/usb_endp.o
+                0x00000000000001be                blaster_usbrecv_hw
+ .text.EP1_IN_Callback
+                0x00000000000001da        0x8 ./src/USBUsr/usb_endp.o
+                0x00000000000001da                EP1_IN_Callback
+ .text.blaster_usbsend_hw
+                0x00000000000001e2       0x16 ./src/USBUsr/usb_endp.o
+                0x00000000000001e2                blaster_usbsend_hw
+ .text.USB_Istr
+                0x00000000000001f8      0x1f0 ./src/USBUsr/usb_istr.o
+                0x00000000000001f8                USB_Istr
+ .text.USBD_Status_In
+                0x00000000000003e8        0x2 ./src/USBUsr/usb_prop.o
+                0x00000000000003e8                USBD_Status_In
+ .text.USBD_Status_Out
+                0x00000000000003ea        0x2 ./src/USBUsr/usb_prop.o
+                0x00000000000003ea                USBD_Status_Out
+ .text.Blaster_Get_VendorData
+                0x00000000000003ec       0x12 ./src/USBUsr/usb_prop.o
+ .text.USBD_NoData_Setup
+                0x00000000000003fe       0x16 ./src/USBUsr/usb_prop.o
+                0x00000000000003fe                USBD_NoData_Setup
+ .text.USBD_Get_Interface_Setting
+                0x0000000000000414        0xa ./src/USBUsr/usb_prop.o
+                0x0000000000000414                USBD_Get_Interface_Setting
+ .text.USBD_SetConfiguration
+                0x000000000000041e        0xe ./src/USBUsr/usb_prop.o
+                0x000000000000041e                USBD_SetConfiguration
+ .text.USBD_SetDeviceAddress
+                0x000000000000042c        0x8 ./src/USBUsr/usb_prop.o
+                0x000000000000042c                USBD_SetDeviceAddress
+ .text.USBD_Reset
+                0x0000000000000434      0x184 ./src/USBUsr/usb_prop.o
+                0x0000000000000434                USBD_Reset
+ .text.USBD_GetDeviceDescriptor
+                0x00000000000005b8        0xe ./src/USBUsr/usb_prop.o
+                0x00000000000005b8                USBD_GetDeviceDescriptor
+ .text.USBD_GetConfigDescriptor
+                0x00000000000005c6       0x12 ./src/USBUsr/usb_prop.o
+                0x00000000000005c6                USBD_GetConfigDescriptor
+ .text.USBD_GetStringDescriptor
+                0x00000000000005d8       0x26 ./src/USBUsr/usb_prop.o
+                0x00000000000005d8                USBD_GetStringDescriptor
+ .text.USBD_Data_Setup
+                0x00000000000005fe       0x8c ./src/USBUsr/usb_prop.o
+                0x00000000000005fe                USBD_Data_Setup
+ .text.USBD_init
+                0x000000000000068a      0x120 ./src/USBUsr/usb_prop.o
+                0x000000000000068a                USBD_init
+ .text.PowerOn  0x00000000000007aa       0x2a ./src/USBUsr/usb_pwr.o
+                0x00000000000007aa                PowerOn
+ .text.Suspend  0x00000000000007d4       0xb8 ./src/USBUsr/usb_pwr.o
+                0x00000000000007d4                Suspend
+ .text.Leave_LowPowerMode
+                0x000000000000088c       0x16 ./src/USBUsr/usb_pwr.o
+                0x000000000000088c                Leave_LowPowerMode
+ .text.Resume_Init
+                0x00000000000008a2       0x2a ./src/USBUsr/usb_pwr.o
+                0x00000000000008a2                Resume_Init
+ .text.Resume   0x00000000000008cc       0xde ./src/USBUsr/usb_pwr.o
+                0x00000000000008cc                Resume
+ .text.Standard_GetConfiguration
+                0x00000000000009aa       0x22 ./src/USBLib/usb_core.o
+                0x00000000000009aa                Standard_GetConfiguration
+ .text.Standard_GetInterface
+                0x00000000000009cc       0x22 ./src/USBLib/usb_core.o
+                0x00000000000009cc                Standard_GetInterface
+ .text.Standard_GetStatus
+                0x00000000000009ee       0xc0 ./src/USBLib/usb_core.o
+                0x00000000000009ee                Standard_GetStatus
+ .text.DataStageIn
+                0x0000000000000aae       0xb0 ./src/USBLib/usb_core.o
+ .text.Standard_SetConfiguration
+                0x0000000000000b5e       0x2e ./src/USBLib/usb_core.o
+                0x0000000000000b5e                Standard_SetConfiguration
+ .text.Standard_SetInterface
+                0x0000000000000b8c       0x50 ./src/USBLib/usb_core.o
+                0x0000000000000b8c                Standard_SetInterface
+ .text.Standard_ClearFeature
+                0x0000000000000bdc      0x160 ./src/USBLib/usb_core.o
+                0x0000000000000bdc                Standard_ClearFeature
+ .text.Standard_SetEndPointFeature
+                0x0000000000000d3c       0xfa ./src/USBLib/usb_core.o
+                0x0000000000000d3c                Standard_SetEndPointFeature
+ .text.Standard_SetDeviceFeature
+                0x0000000000000e36       0x1e ./src/USBLib/usb_core.o
+                0x0000000000000e36                Standard_SetDeviceFeature
+ .text.Standard_GetDescriptorData
+                0x0000000000000e54       0x18 ./src/USBLib/usb_core.o
+                0x0000000000000e54                Standard_GetDescriptorData
+ .text.Post0_Process
+                0x0000000000000e6c       0x36 ./src/USBLib/usb_core.o
+                0x0000000000000e6c                Post0_Process
+ .text.Setup0_Process
+                0x0000000000000ea2      0x35c ./src/USBLib/usb_core.o
+                0x0000000000000ea2                Setup0_Process
+ .text.Out0_Process
+                0x00000000000011fe       0xe6 ./src/USBLib/usb_core.o
+                0x00000000000011fe                Out0_Process
+ .text.SetDeviceAddress
+                0x00000000000012e4       0x50 ./src/USBLib/usb_core.o
+                0x00000000000012e4                SetDeviceAddress
+ .text.In0_Process
+                0x0000000000001334       0x5e ./src/USBLib/usb_core.o
+                0x0000000000001334                In0_Process
+ .text.NOP_Process
+                0x0000000000001392        0x2 ./src/USBLib/usb_core.o
+                0x0000000000001392                NOP_Process
+ .text.USB_Init
+                0x0000000000001394       0x32 ./src/USBLib/usb_init.o
+                0x0000000000001394                USB_Init
+ .text.CTR_LP   0x00000000000013c6      0x48a ./src/USBLib/usb_int.o
+                0x00000000000013c6                CTR_LP
+ .text.UserToPMABufferCopy
+                0x0000000000001850       0x22 ./src/USBLib/usb_mem.o
+                0x0000000000001850                UserToPMABufferCopy
+ .text.PMAToUserBufferCopy
+                0x0000000000001872       0x1c ./src/USBLib/usb_mem.o
+                0x0000000000001872                PMAToUserBufferCopy
+ .text.SetBTABLE
+                0x000000000000188e       0x10 ./src/USBLib/usb_regs.o
+                0x000000000000188e                SetBTABLE
+ .text.SetEPType
+                0x000000000000189e       0x20 ./src/USBLib/usb_regs.o
+                0x000000000000189e                SetEPType
+ .text.SetEPTxStatus
+                0x00000000000018be       0x54 ./src/USBLib/usb_regs.o
+                0x00000000000018be                SetEPTxStatus
+ .text.SetEPRxStatus
+                0x0000000000001912       0x5e ./src/USBLib/usb_regs.o
+                0x0000000000001912                SetEPRxStatus
+ .text.SetEPTxValid
+                0x0000000000001970       0x48 ./src/USBLib/usb_regs.o
+                0x0000000000001970                SetEPTxValid
+ .text.SetEPRxValid
+                0x00000000000019b8       0x48 ./src/USBLib/usb_regs.o
+                0x00000000000019b8                SetEPRxValid
+ .text.ClearDTOG_RX
+                0x0000000000001a00       0x30 ./src/USBLib/usb_regs.o
+                0x0000000000001a00                ClearDTOG_RX
+ .text.ClearDTOG_TX
+                0x0000000000001a30       0x2e ./src/USBLib/usb_regs.o
+                0x0000000000001a30                ClearDTOG_TX
+ .text.SetEPTxAddr
+                0x0000000000001a5e       0x20 ./src/USBLib/usb_regs.o
+                0x0000000000001a5e                SetEPTxAddr
+ .text.SetEPRxAddr
+                0x0000000000001a7e       0x22 ./src/USBLib/usb_regs.o
+                0x0000000000001a7e                SetEPRxAddr
+ .text.GetEPTxAddr
+                0x0000000000001aa0       0x1c ./src/USBLib/usb_regs.o
+                0x0000000000001aa0                GetEPTxAddr
+ .text.GetEPRxAddr
+                0x0000000000001abc       0x1e ./src/USBLib/usb_regs.o
+                0x0000000000001abc                GetEPRxAddr
+ .text.SetEPTxCount
+                0x0000000000001ada       0x1e ./src/USBLib/usb_regs.o
+                0x0000000000001ada                SetEPTxCount
+ .text.SetEPRxCount
+                0x0000000000001af8       0x4c ./src/USBLib/usb_regs.o
+                0x0000000000001af8                SetEPRxCount
+ .text.GetEPRxCount
+                0x0000000000001b44       0x22 ./src/USBLib/usb_regs.o
+                0x0000000000001b44                GetEPRxCount
+ .text.ByteSwap
+                0x0000000000001b66        0xe ./src/USBLib/usb_regs.o
+                0x0000000000001b66                ByteSwap
+ .text.USB_SIL_Init
+                0x0000000000001b74       0x20 ./src/USBLib/usb_sil.o
+                0x0000000000001b74                USB_SIL_Init
+ .text.USB_SIL_Write
+                0x0000000000001b94       0x2a ./src/USBLib/usb_sil.o
+                0x0000000000001b94                USB_SIL_Write
+ .text.USB_SIL_Read
+                0x0000000000001bbe       0x24 ./src/USBLib/usb_sil.o
+                0x0000000000001bbe                USB_SIL_Read
+ .text.vector_handler
+                0x0000000000001be2       0x6c ./src/Startup/startup_ch32v20x_D6.o
+                0x0000000000001be2                NMI_Handler
+                0x0000000000001be4                HardFault_Handler
+                0x0000000000001be6                Ecall_M_Mode_Handler
+                0x0000000000001be8                Ecall_U_Mode_Handler
+                0x0000000000001bea                Break_Point_Handler
+                0x0000000000001bee                SW_Handler
+                0x0000000000001bf0                WWDG_IRQHandler
+                0x0000000000001bf2                PVD_IRQHandler
+                0x0000000000001bf4                TAMPER_IRQHandler
+                0x0000000000001bf6                RTC_IRQHandler
+                0x0000000000001bf8                FLASH_IRQHandler
+                0x0000000000001bfa                RCC_IRQHandler
+                0x0000000000001bfc                EXTI0_IRQHandler
+                0x0000000000001bfe                EXTI1_IRQHandler
+                0x0000000000001c00                EXTI2_IRQHandler
+                0x0000000000001c02                EXTI3_IRQHandler
+                0x0000000000001c04                EXTI4_IRQHandler
+                0x0000000000001c06                DMA1_Channel1_IRQHandler
+                0x0000000000001c08                DMA1_Channel2_IRQHandler
+                0x0000000000001c0a                DMA1_Channel3_IRQHandler
+                0x0000000000001c0c                DMA1_Channel4_IRQHandler
+                0x0000000000001c0e                DMA1_Channel5_IRQHandler
+                0x0000000000001c10                DMA1_Channel6_IRQHandler
+                0x0000000000001c12                DMA1_Channel7_IRQHandler
+                0x0000000000001c14                ADC1_2_IRQHandler
+                0x0000000000001c16                USB_HP_CAN1_TX_IRQHandler
+                0x0000000000001c1a                CAN1_RX1_IRQHandler
+                0x0000000000001c1c                CAN1_SCE_IRQHandler
+                0x0000000000001c1e                EXTI9_5_IRQHandler
+                0x0000000000001c20                TIM1_BRK_IRQHandler
+                0x0000000000001c22                TIM1_UP_IRQHandler
+                0x0000000000001c24                TIM1_TRG_COM_IRQHandler
+                0x0000000000001c26                TIM1_CC_IRQHandler
+                0x0000000000001c28                TIM2_IRQHandler
+                0x0000000000001c2a                TIM3_IRQHandler
+                0x0000000000001c2c                TIM4_IRQHandler
+                0x0000000000001c2e                I2C1_EV_IRQHandler
+                0x0000000000001c30                I2C1_ER_IRQHandler
+                0x0000000000001c32                I2C2_EV_IRQHandler
+                0x0000000000001c34                I2C2_ER_IRQHandler
+                0x0000000000001c36                SPI1_IRQHandler
+                0x0000000000001c38                SPI2_IRQHandler
+                0x0000000000001c3a                USART1_IRQHandler
+                0x0000000000001c3c                USART2_IRQHandler
+                0x0000000000001c3e                USART3_IRQHandler
+                0x0000000000001c40                EXTI15_10_IRQHandler
+                0x0000000000001c42                RTCAlarm_IRQHandler
+                0x0000000000001c46                USBHD_IRQHandler
+                0x0000000000001c48                USBHDWakeUp_IRQHandler
+                0x0000000000001c4a                UART4_IRQHandler
+                0x0000000000001c4c                DMA1_Channel8_IRQHandler
+ .text.handle_reset
+                0x0000000000001c4e       0x86 ./src/Startup/startup_ch32v20x_D6.o
+                0x0000000000001c4e                handle_reset
+ .text.SystemInit
+                0x0000000000001cd4       0xac ./src/Startup/system_ch32v20x.o
+                0x0000000000001cd4                SystemInit
+ .text.EXTI_Init
+                0x0000000000001d80       0xa2 ./src/Peripheral/ch32v20x_exti.o
+                0x0000000000001d80                EXTI_Init
+ .text.EXTI_ClearITPendingBit
+                0x0000000000001e22        0xa ./src/Peripheral/ch32v20x_exti.o
+                0x0000000000001e22                EXTI_ClearITPendingBit
+ .text.GPIO_Init
+                0x0000000000001e2c       0xf8 ./src/Peripheral/ch32v20x_gpio.o
+                0x0000000000001e2c                GPIO_Init
+ .text.GPIO_ReadInputDataBit
+                0x0000000000001f24       0x1c ./src/Peripheral/ch32v20x_gpio.o
+                0x0000000000001f24                GPIO_ReadInputDataBit
+ .text.GPIO_WriteBit
+                0x0000000000001f40       0x1c ./src/Peripheral/ch32v20x_gpio.o
+                0x0000000000001f40                GPIO_WriteBit
+ .text.NVIC_Init
+                0x0000000000001f5c      0x15c ./src/Peripheral/ch32v20x_misc.o
+                0x0000000000001f5c                NVIC_Init
+ .text.RCC_USBCLKConfig
+                0x00000000000020b8       0x1a ./src/Peripheral/ch32v20x_rcc.o
+                0x00000000000020b8                RCC_USBCLKConfig
+ .text.RCC_APB2PeriphClockCmd
+                0x00000000000020d2       0x1e ./src/Peripheral/ch32v20x_rcc.o
+                0x00000000000020d2                RCC_APB2PeriphClockCmd
+ .text.RCC_APB1PeriphClockCmd
+                0x00000000000020f0       0x1e ./src/Peripheral/ch32v20x_rcc.o
+                0x00000000000020f0                RCC_APB1PeriphClockCmd
+ .text.bport_init
+                0x000000000000210e       0x70 ./src/blaster_port.o
+                0x000000000000210e                bport_init
+ .text.bport_state_set
+                0x000000000000217e       0x36 ./src/blaster_port.o
+                0x000000000000217e                bport_state_set
+ .text.bport_state_get
+                0x00000000000021b4       0x16 ./src/blaster_port.o
+                0x00000000000021b4                bport_state_get
+ .text.bport_shift_out
+                0x00000000000021ca      0x14a ./src/blaster_port.o
+                0x00000000000021ca                bport_shift_out
+ .text.bport_shift_io
+                0x0000000000002314      0x1f0 ./src/blaster_port.o
+                0x0000000000002314                bport_shift_io
+ .text.SysTick_Config
+                0x0000000000002504       0x2a ./src/main.o
+                0x0000000000002504                SysTick_Config
+ .text.SysTick_Handler
+                0x000000000000252e       0x16 ./src/main.o
+                0x000000000000252e                SysTick_Handler
+ .text.millis   0x0000000000002544        0x6 ./src/main.o
+                0x0000000000002544                millis
+ .text.USB_Config
+                0x000000000000254a       0x6a ./src/main.o
+                0x000000000000254a                USB_Config
+ .text.main     0x00000000000025b4       0x26 ./src/main.o
+                0x00000000000025b4                main
+ .text.USB_LP_CAN1_RX0_IRQHandler
+                0x00000000000025da        0x8 ./src/main.o
+                0x00000000000025da                USB_LP_CAN1_RX0_IRQHandler
+ .text.USBWakeUp_IRQHandler
+                0x00000000000025e2        0xc ./src/main.o
+                0x00000000000025e2                USBWakeUp_IRQHandler
+ .text.blaster_init
+                0x00000000000025ee       0x48 ./core/blaster.o
+                0x00000000000025ee                blaster_init
+ .text.blaster_exec
+                0x0000000000002636      0x134 ./core/blaster.o
+                0x0000000000002636                blaster_exec
+ .text.ft245rom_checksum
+                0x000000000000276a       0x3a ./core/ft245rom.o
+                0x000000000000276a                ft245rom_checksum
+ .text.ft245rom_init
+                0x00000000000027a4      0x16a ./core/ft245rom.o
+                0x00000000000027a4                ft245rom_init
+ .text.ft245rom_read
+                0x000000000000290e       0x10 ./core/ft245rom.o
+                0x000000000000290e                ft245rom_read
+ .text.ringbuf_init
+                0x000000000000291e       0x22 ./core/ringbuf.o
+                0x000000000000291e                ringbuf_init
+ .text.ringbuf_use_len
+                0x0000000000002940        0xa ./core/ringbuf.o
+                0x0000000000002940                ringbuf_use_len
+ .text.ringbuf_is_full
+                0x000000000000294a       0x12 ./core/ringbuf.o
+                0x000000000000294a                ringbuf_is_full
+ .text.ringbuf_get
+                0x000000000000295c       0x5a ./core/ringbuf.o
+                0x000000000000295c                ringbuf_get
+ .text.ringbuf_putc
+                0x00000000000029b6       0x2c ./core/ringbuf.o
+                0x00000000000029b6                ringbuf_putc
+ .text.memcpy   0x00000000000029e2       0xb2 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a(lib_a-memcpy.o)
+                0x00000000000029e2                memcpy
+ *(.rodata)
+ *(.rodata*)
+ .rodata.Blaster_ConfigDescriptor
+                0x0000000000002a94       0x20 ./src/USBUsr/usb_desc.o
+                0x0000000000002a94                Blaster_ConfigDescriptor
+ .rodata.Blaster_DeviceDescriptor
+                0x0000000000002ab4       0x12 ./src/USBUsr/usb_desc.o
+                0x0000000000002ab4                Blaster_DeviceDescriptor
+ *fill*         0x0000000000002ac6        0x2 
+ .rodata.Blaster_StringProduct
+                0x0000000000002ac8       0x18 ./src/USBUsr/usb_desc.o
+                0x0000000000002ac8                Blaster_StringProduct
+ .rodata.Blaster_StringVendor
+                0x0000000000002ae0        0xe ./src/USBUsr/usb_desc.o
+                0x0000000000002ae0                Blaster_StringVendor
+ *fill*         0x0000000000002aee        0x2 
+ .rodata.Resume
+                0x0000000000002af0       0x18 ./src/USBUsr/usb_pwr.o
+ *(.glue_7)
+ *(.glue_7t)
+ *(.gnu.linkonce.t.*)
+                0x0000000000002b08                . = ALIGN (0x4)
+
+.rela.dyn       0x0000000000002b08        0x0
+ .rela.init     0x0000000000002b08        0x0 ./src/USBUsr/usb_desc.o
+ .rela.vector   0x0000000000002b08        0x0 ./src/USBUsr/usb_desc.o
+ .rela.text.handle_reset
+                0x0000000000002b08        0x0 ./src/USBUsr/usb_desc.o
+
+.fini           0x0000000000002b08        0x0
+ *(SORT_NONE(.fini))
+                0x0000000000002b08                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (_eitcm = .)
+
+.preinit_array  0x0000000000002b08        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000000002b08        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000000000002b08        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.dalign         0x0000000020000000        0x0 load address 0x0000000000002b08
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                PROVIDE (_data_vma = .)
+
+.dlalign        0x0000000000002b08        0x0
+                0x0000000000002b08                . = ALIGN (0x4)
+                0x0000000000002b08                PROVIDE (_data_lma = .)
+
+.data           0x0000000020000000       0xe0 load address 0x0000000000002b08
+ *(.gnu.linkonce.r.*)
+ *(.data .data.*)
+ .data.Blaster_StringSerial
+                0x0000000020000000       0x12 ./src/USBUsr/usb_desc.o
+                0x0000000020000000                Blaster_StringSerial
+ *fill*         0x0000000020000012        0x2 
+ .data.pEpInt_IN
+                0x0000000020000014       0x1c ./src/USBUsr/usb_istr.o
+                0x0000000020000014                pEpInt_IN
+ .data.pEpInt_OUT
+                0x0000000020000030       0x1c ./src/USBUsr/usb_istr.o
+                0x0000000020000030                pEpInt_OUT
+ .data.Device_Property
+                0x000000002000004c       0x30 ./src/USBUsr/usb_prop.o
+                0x000000002000004c                Device_Property
+ .data.String_Descriptor
+                0x000000002000007c       0x20 ./src/USBUsr/usb_prop.o
+                0x000000002000007c                String_Descriptor
+ .data.User_Standard_Requests
+                0x000000002000009c       0x24 ./src/USBUsr/usb_prop.o
+                0x000000002000009c                User_Standard_Requests
+ *(.gnu.linkonce.d.*)
+                0x00000000200000c0                . = ALIGN (0x8)
+                0x00000000200008c0                PROVIDE (__global_pointer$ = (. + 0x800))
+ *(.sdata .sdata.*)
+ .sdata.Config_Descriptor
+                0x00000000200000c0        0x8 ./src/USBUsr/usb_prop.o
+                0x00000000200000c0                Config_Descriptor
+ .sdata.Device_Descriptor
+                0x00000000200000c8        0x8 ./src/USBUsr/usb_prop.o
+                0x00000000200000c8                Device_Descriptor
+ .sdata.Device_Table
+                0x00000000200000d0        0x2 ./src/USBUsr/usb_prop.o
+                0x00000000200000d0                Device_Table
+ .sdata.fSuspendEnabled
+                0x00000000200000d2        0x1 ./src/USBUsr/usb_pwr.o
+                0x00000000200000d2                fSuspendEnabled
+ *fill*         0x00000000200000d3        0x1 
+ .sdata.SystemCoreClock
+                0x00000000200000d4        0x4 ./src/Startup/system_ch32v20x.o
+                0x00000000200000d4                SystemCoreClock
+ .sdata.g_blaster_tx_ready
+                0x00000000200000d8        0x1 ./core/blaster.o
+                0x00000000200000d8                g_blaster_tx_ready
+ *(.sdata2.*)
+ *fill*         0x00000000200000d9        0x3 
+ .sdata2.Blaster_StringLangID
+                0x00000000200000dc        0x4 ./src/USBUsr/usb_desc.o
+                0x00000000200000dc                Blaster_StringLangID
+ *(.gnu.linkonce.s.*)
+                0x00000000200000e0                . = ALIGN (0x8)
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+                0x00000000200000e0                . = ALIGN (0x4)
+                0x00000000200000e0                PROVIDE (_edata = .)
+
+.bss            0x00000000200000e0      0x228 load address 0x0000000000002be8
+                0x00000000200000e0                . = ALIGN (0x4)
+                0x00000000200000e0                PROVIDE (_sbss = .)
+ *(.sbss*)
+ .sbss.Recv_len
+                0x00000000200000e0        0x1 ./src/USBUsr/usb_endp.o
+ .sbss.bIntPackSOF
+                0x00000000200000e1        0x1 ./src/USBUsr/usb_istr.o
+                0x00000000200000e1                bIntPackSOF
+ *fill*         0x00000000200000e2        0x2 
+ .sbss.esof_counter
+                0x00000000200000e4        0x4 ./src/USBUsr/usb_istr.o
+                0x00000000200000e4                esof_counter
+ .sbss.wCNTR    0x00000000200000e8        0x4 ./src/USBUsr/usb_istr.o
+                0x00000000200000e8                wCNTR
+ .sbss.wIstr    0x00000000200000ec        0x2 ./src/USBUsr/usb_istr.o
+                0x00000000200000ec                wIstr
+ *fill*         0x00000000200000ee        0x2 
+ .sbss.report_buf
+                0x00000000200000f0        0x2 ./src/USBUsr/usb_prop.o
+ *fill*         0x00000000200000f2        0x2 
+ .sbss.ResumeS  0x00000000200000f4        0x8 ./src/USBUsr/usb_pwr.o
+                0x00000000200000f4                ResumeS
+ .sbss.bDeviceState
+                0x00000000200000fc        0x4 ./src/USBUsr/usb_pwr.o
+                0x00000000200000fc                bDeviceState
+ .sbss.remotewakeupon
+                0x0000000020000100        0x4 ./src/USBUsr/usb_pwr.o
+                0x0000000020000100                remotewakeupon
+ .sbss.Data_Mul_MaxPacketSize
+                0x0000000020000104        0x1 ./src/USBLib/usb_core.o
+                0x0000000020000104                Data_Mul_MaxPacketSize
+ *fill*         0x0000000020000105        0x3 
+ .sbss.StatusInfo
+                0x0000000020000108        0x2 ./src/USBLib/usb_core.o
+                0x0000000020000108                StatusInfo
+ .sbss.EPindex  0x000000002000010a        0x1 ./src/USBLib/usb_init.o
+                0x000000002000010a                EPindex
+ *fill*         0x000000002000010b        0x1 
+ .sbss.pInformation
+                0x000000002000010c        0x4 ./src/USBLib/usb_init.o
+                0x000000002000010c                pInformation
+ .sbss.pProperty
+                0x0000000020000110        0x4 ./src/USBLib/usb_init.o
+                0x0000000020000110                pProperty
+ .sbss.pUser_Standard_Requests
+                0x0000000020000114        0x4 ./src/USBLib/usb_init.o
+                0x0000000020000114                pUser_Standard_Requests
+ .sbss.wInterrupt_Mask
+                0x0000000020000118        0x2 ./src/USBLib/usb_init.o
+                0x0000000020000118                wInterrupt_Mask
+ .sbss.SaveRState
+                0x000000002000011a        0x2 ./src/USBLib/usb_int.o
+                0x000000002000011a                SaveRState
+ .sbss.SaveTState
+                0x000000002000011c        0x2 ./src/USBLib/usb_int.o
+                0x000000002000011c                SaveTState
+ .sbss.MCU_Version
+                0x000000002000011e        0x1 ./src/Peripheral/ch32v20x_gpio.o
+                0x000000002000011e                MCU_Version
+ *fill*         0x000000002000011f        0x1 
+ .sbss.NVIC_Priority_Group
+                0x0000000020000120        0x4 ./src/Peripheral/ch32v20x_misc.o
+                0x0000000020000120                NVIC_Priority_Group
+ .sbss.SysTick_ms
+                0x0000000020000124        0x4 ./src/main.o
+                0x0000000020000124                SysTick_ms
+ .sbss.g_blaster_rx_req
+                0x0000000020000128        0x1 ./core/blaster.o
+                0x0000000020000128                g_blaster_rx_req
+ .sbss.s_blaster_read_en
+                0x0000000020000129        0x1 ./core/blaster.o
+ .sbss.s_blaster_senddummy
+                0x000000002000012a        0x1 ./core/blaster.o
+ *fill*         0x000000002000012b        0x1 
+ .sbss.s_blaster_sendtime
+                0x000000002000012c        0x4 ./core/blaster.o
+ .sbss.s_blaster_shift_cnt
+                0x0000000020000130        0x4 ./core/blaster.o
+ .sbss.s_recv_buff_idx
+                0x0000000020000134        0x4 ./core/blaster.o
+ .sbss.s_recv_buff_len
+                0x0000000020000138        0x4 ./core/blaster.o
+ *(.gnu.linkonce.sb.*)
+ *(.bss*)
+ .bss.Recv_buf  0x000000002000013c       0x40 ./src/USBUsr/usb_endp.o
+ .bss.EP        0x000000002000017c       0x20 ./src/USBUsr/usb_pwr.o
+                0x000000002000017c                EP
+ .bss.Device_Info
+                0x000000002000019c       0x1c ./src/USBLib/usb_init.o
+                0x000000002000019c                Device_Info
+ .bss.s_recv_buffer
+                0x00000000200001b8       0x40 ./core/blaster.o
+ .bss.s_send_buffer
+                0x00000000200001f8       0x40 ./core/blaster.o
+ .bss.s_send_packet_buff
+                0x0000000020000238       0x40 ./core/blaster.o
+ .bss.s_send_ring_buff
+                0x0000000020000278       0x10 ./core/blaster.o
+ .bss.s_ft245rom_buf
+                0x0000000020000288       0x80 ./core/ft245rom.o
+ *(.gnu.linkonce.b.*)
+ *(COMMON*)
+                0x0000000020000308                . = ALIGN (0x4)
+                0x0000000020000308                PROVIDE (_ebss = .)
+                [!provide]                        PROVIDE (_end = _ebss)
+                [!provide]                        PROVIDE (end = .)
+
+.stack          0x0000000020001800     0x1000
+                [!provide]                        PROVIDE (_heap_end = .)
+                0x0000000020001800                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_susrstack = .)
+                0x0000000020002800                . = (. + __stack_size)
+ *fill*         0x0000000020001800     0x1000 
+                0x0000000020002800                PROVIDE (_eusrstack = .)
+OUTPUT(Blaster.elf elf32-littleriscv)
+
+.debug_info     0x0000000000000000     0xb103
+ .debug_info    0x0000000000000000      0x5a5 ./src/USBUsr/usb_desc.o
+ .debug_info    0x00000000000005a5      0xef9 ./src/USBUsr/usb_endp.o
+ .debug_info    0x000000000000149e      0x65c ./src/USBUsr/usb_istr.o
+ .debug_info    0x0000000000001afa      0xd49 ./src/USBUsr/usb_prop.o
+ .debug_info    0x0000000000002843      0x73a ./src/USBUsr/usb_pwr.o
+ .debug_info    0x0000000000002f7d      0xf31 ./src/USBLib/usb_core.o
+ .debug_info    0x0000000000003eae      0x534 ./src/USBLib/usb_init.o
+ .debug_info    0x00000000000043e2      0x648 ./src/USBLib/usb_int.o
+ .debug_info    0x0000000000004a2a      0x5ce ./src/USBLib/usb_mem.o
+ .debug_info    0x0000000000004ff8     0x1191 ./src/USBLib/usb_regs.o
+ .debug_info    0x0000000000006189      0x63a ./src/USBLib/usb_sil.o
+ .debug_info    0x00000000000067c3       0x22 ./src/Startup/startup_ch32v20x_D6.o
+ .debug_info    0x00000000000067e5      0x28d ./src/Startup/system_ch32v20x.o
+ .debug_info    0x0000000000006a72      0x35f ./src/Peripheral/ch32v20x_exti.o
+ .debug_info    0x0000000000006dd1      0x89c ./src/Peripheral/ch32v20x_gpio.o
+ .debug_info    0x000000000000766d      0x6de ./src/Peripheral/ch32v20x_misc.o
+ .debug_info    0x0000000000007d4b      0x9ae ./src/Peripheral/ch32v20x_rcc.o
+ .debug_info    0x00000000000086f9      0xb41 ./src/blaster_port.o
+ .debug_info    0x000000000000923a      0xc75 ./src/main.o
+ .debug_info    0x0000000000009eaf      0x46b ./core/blaster.o
+ .debug_info    0x000000000000a31a      0x222 ./core/ft245rom.o
+ .debug_info    0x000000000000a53c      0xbc7 ./core/ringbuf.o
+
+.debug_abbrev   0x0000000000000000     0x2b0b
+ .debug_abbrev  0x0000000000000000      0x12f ./src/USBUsr/usb_desc.o
+ .debug_abbrev  0x000000000000012f      0x2df ./src/USBUsr/usb_endp.o
+ .debug_abbrev  0x000000000000040e      0x1c3 ./src/USBUsr/usb_istr.o
+ .debug_abbrev  0x00000000000005d1      0x3d6 ./src/USBUsr/usb_prop.o
+ .debug_abbrev  0x00000000000009a7      0x24d ./src/USBUsr/usb_pwr.o
+ .debug_abbrev  0x0000000000000bf4      0x425 ./src/USBLib/usb_core.o
+ .debug_abbrev  0x0000000000001019      0x138 ./src/USBLib/usb_init.o
+ .debug_abbrev  0x0000000000001151      0x197 ./src/USBLib/usb_int.o
+ .debug_abbrev  0x00000000000012e8      0x16f ./src/USBLib/usb_mem.o
+ .debug_abbrev  0x0000000000001457      0x2a1 ./src/USBLib/usb_regs.o
+ .debug_abbrev  0x00000000000016f8      0x1b5 ./src/USBLib/usb_sil.o
+ .debug_abbrev  0x00000000000018ad       0x12 ./src/Startup/startup_ch32v20x_D6.o
+ .debug_abbrev  0x00000000000018bf      0x18f ./src/Startup/system_ch32v20x.o
+ .debug_abbrev  0x0000000000001a4e      0x179 ./src/Peripheral/ch32v20x_exti.o
+ .debug_abbrev  0x0000000000001bc7      0x230 ./src/Peripheral/ch32v20x_gpio.o
+ .debug_abbrev  0x0000000000001df7      0x1d3 ./src/Peripheral/ch32v20x_misc.o
+ .debug_abbrev  0x0000000000001fca      0x259 ./src/Peripheral/ch32v20x_rcc.o
+ .debug_abbrev  0x0000000000002223      0x184 ./src/blaster_port.o
+ .debug_abbrev  0x00000000000023a7      0x2a5 ./src/main.o
+ .debug_abbrev  0x000000000000264c      0x184 ./core/blaster.o
+ .debug_abbrev  0x00000000000027d0       0xfd ./core/ft245rom.o
+ .debug_abbrev  0x00000000000028cd      0x23e ./core/ringbuf.o
+
+.debug_aranges  0x0000000000000000      0x840
+ .debug_aranges
+                0x0000000000000000       0x18 ./src/USBUsr/usb_desc.o
+ .debug_aranges
+                0x0000000000000018       0x38 ./src/USBUsr/usb_endp.o
+ .debug_aranges
+                0x0000000000000050       0x20 ./src/USBUsr/usb_istr.o
+ .debug_aranges
+                0x0000000000000070       0x80 ./src/USBUsr/usb_prop.o
+ .debug_aranges
+                0x00000000000000f0       0x50 ./src/USBUsr/usb_pwr.o
+ .debug_aranges
+                0x0000000000000140       0x98 ./src/USBLib/usb_core.o
+ .debug_aranges
+                0x00000000000001d8       0x20 ./src/USBLib/usb_init.o
+ .debug_aranges
+                0x00000000000001f8       0x28 ./src/USBLib/usb_int.o
+ .debug_aranges
+                0x0000000000000220       0x28 ./src/USBLib/usb_mem.o
+ .debug_aranges
+                0x0000000000000248      0x1f0 ./src/USBLib/usb_regs.o
+ .debug_aranges
+                0x0000000000000438       0x30 ./src/USBLib/usb_sil.o
+ .debug_aranges
+                0x0000000000000468       0x30 ./src/Startup/startup_ch32v20x_D6.o
+ .debug_aranges
+                0x0000000000000498       0x28 ./src/Startup/system_ch32v20x.o
+ .debug_aranges
+                0x00000000000004c0       0x58 ./src/Peripheral/ch32v20x_exti.o
+ .debug_aranges
+                0x0000000000000518       0xa8 ./src/Peripheral/ch32v20x_gpio.o
+ .debug_aranges
+                0x00000000000005c0       0x28 ./src/Peripheral/ch32v20x_misc.o
+ .debug_aranges
+                0x00000000000005e8      0x128 ./src/Peripheral/ch32v20x_rcc.o
+ .debug_aranges
+                0x0000000000000710       0x40 ./src/blaster_port.o
+ .debug_aranges
+                0x0000000000000750       0x50 ./src/main.o
+ .debug_aranges
+                0x00000000000007a0       0x28 ./core/blaster.o
+ .debug_aranges
+                0x00000000000007c8       0x30 ./core/ft245rom.o
+ .debug_aranges
+                0x00000000000007f8       0x48 ./core/ringbuf.o
+
+.debug_line     0x0000000000000000     0xa7d3
+ .debug_line    0x0000000000000000      0x231 ./src/USBUsr/usb_desc.o
+ .debug_line    0x0000000000000231      0x3c7 ./src/USBUsr/usb_endp.o
+ .debug_line    0x00000000000005f8      0x5b6 ./src/USBUsr/usb_istr.o
+ .debug_line    0x0000000000000bae      0x99b ./src/USBUsr/usb_prop.o
+ .debug_line    0x0000000000001549      0x7a7 ./src/USBUsr/usb_pwr.o
+ .debug_line    0x0000000000001cf0     0x1a04 ./src/USBLib/usb_core.o
+ .debug_line    0x00000000000036f4      0x254 ./src/USBLib/usb_init.o
+ .debug_line    0x0000000000003948      0x75b ./src/USBLib/usb_int.o
+ .debug_line    0x00000000000040a3      0x37c ./src/USBLib/usb_mem.o
+ .debug_line    0x000000000000441f     0x10da ./src/USBLib/usb_regs.o
+ .debug_line    0x00000000000054f9      0x2a6 ./src/USBLib/usb_sil.o
+ .debug_line    0x000000000000579f      0x263 ./src/Startup/startup_ch32v20x_D6.o
+ .debug_line    0x0000000000005a02      0x522 ./src/Startup/system_ch32v20x.o
+ .debug_line    0x0000000000005f24      0x58d ./src/Peripheral/ch32v20x_exti.o
+ .debug_line    0x00000000000064b1     0x1022 ./src/Peripheral/ch32v20x_gpio.o
+ .debug_line    0x00000000000074d3      0x553 ./src/Peripheral/ch32v20x_misc.o
+ .debug_line    0x0000000000007a26     0x10d8 ./src/Peripheral/ch32v20x_rcc.o
+ .debug_line    0x0000000000008afe      0x5dd ./src/blaster_port.o
+ .debug_line    0x00000000000090db      0x5b0 ./src/main.o
+ .debug_line    0x000000000000968b      0x570 ./core/blaster.o
+ .debug_line    0x0000000000009bfb      0x6aa ./core/ft245rom.o
+ .debug_line    0x000000000000a2a5      0x52e ./core/ringbuf.o
+
+.debug_str      0x0000000000000000     0x2997
+ .debug_str     0x0000000000000000      0x5b5 ./src/USBUsr/usb_desc.o
+                                        0x6c5 (size before relaxing)
+ .debug_str     0x00000000000005b5      0x4bd ./src/USBUsr/usb_endp.o
+                                        0xaa3 (size before relaxing)
+ .debug_str     0x0000000000000a72       0xfe ./src/USBUsr/usb_istr.o
+                                        0x6b9 (size before relaxing)
+ .debug_str     0x0000000000000b70      0x3a2 ./src/USBUsr/usb_prop.o
+                                        0xa3f (size before relaxing)
+ .debug_str     0x0000000000000f12       0x81 ./src/USBUsr/usb_pwr.o
+                                        0x757 (size before relaxing)
+ .debug_str     0x0000000000000f93      0x3c9 ./src/USBLib/usb_core.o
+                                        0xb60 (size before relaxing)
+ .debug_str     0x000000000000135c       0x22 ./src/USBLib/usb_init.o
+                                        0x5d7 (size before relaxing)
+ .debug_str     0x000000000000137e       0x3c ./src/USBLib/usb_int.o
+                                        0x635 (size before relaxing)
+ .debug_str     0x00000000000013ba       0x48 ./src/USBLib/usb_mem.o
+                                        0x625 (size before relaxing)
+ .debug_str     0x0000000000001402      0x325 ./src/USBLib/usb_regs.o
+                                        0x9ad (size before relaxing)
+ .debug_str     0x0000000000001727       0x46 ./src/USBLib/usb_sil.o
+                                        0x67d (size before relaxing)
+ .debug_str     0x000000000000176d       0x31 ./src/Startup/startup_ch32v20x_D6.o
+                                         0x57 (size before relaxing)
+ .debug_str     0x000000000000179e       0xe2 ./src/Startup/system_ch32v20x.o
+                                        0x2b7 (size before relaxing)
+ .debug_str     0x0000000000001880      0x1d2 ./src/Peripheral/ch32v20x_exti.o
+                                        0x39d (size before relaxing)
+ .debug_str     0x0000000000001a52      0x375 ./src/Peripheral/ch32v20x_gpio.o
+                                        0x58d (size before relaxing)
+ .debug_str     0x0000000000001dc7      0x4af ./src/Peripheral/ch32v20x_misc.o
+                                        0x695 (size before relaxing)
+ .debug_str     0x0000000000002276      0x3de ./src/Peripheral/ch32v20x_rcc.o
+                                        0x6cc (size before relaxing)
+ .debug_str     0x0000000000002654       0x67 ./src/blaster_port.o
+                                        0x3c9 (size before relaxing)
+ .debug_str     0x00000000000026bb       0xdd ./src/main.o
+                                        0xc83 (size before relaxing)
+ .debug_str     0x0000000000002798      0x173 ./core/blaster.o
+                                        0x3d7 (size before relaxing)
+ .debug_str     0x000000000000290b       0x4f ./core/ft245rom.o
+                                        0x29a (size before relaxing)
+ .debug_str     0x000000000000295a       0x3d ./core/ringbuf.o
+                                        0x63b (size before relaxing)
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 ./src/USBUsr/usb_desc.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 ./src/USBUsr/usb_endp.o
+ .comment       0x0000000000000033       0x34 ./src/USBUsr/usb_istr.o
+ .comment       0x0000000000000033       0x34 ./src/USBUsr/usb_prop.o
+ .comment       0x0000000000000033       0x34 ./src/USBUsr/usb_pwr.o
+ .comment       0x0000000000000033       0x34 ./src/USBLib/usb_core.o
+ .comment       0x0000000000000033       0x34 ./src/USBLib/usb_init.o
+ .comment       0x0000000000000033       0x34 ./src/USBLib/usb_int.o
+ .comment       0x0000000000000033       0x34 ./src/USBLib/usb_mem.o
+ .comment       0x0000000000000033       0x34 ./src/USBLib/usb_regs.o
+ .comment       0x0000000000000033       0x34 ./src/USBLib/usb_sil.o
+ .comment       0x0000000000000033       0x34 ./src/Startup/system_ch32v20x.o
+ .comment       0x0000000000000033       0x34 ./src/Peripheral/ch32v20x_exti.o
+ .comment       0x0000000000000033       0x34 ./src/Peripheral/ch32v20x_gpio.o
+ .comment       0x0000000000000033       0x34 ./src/Peripheral/ch32v20x_misc.o
+ .comment       0x0000000000000033       0x34 ./src/Peripheral/ch32v20x_rcc.o
+ .comment       0x0000000000000033       0x34 ./src/blaster_port.o
+ .comment       0x0000000000000033       0x34 ./src/main.o
+ .comment       0x0000000000000033       0x34 ./core/blaster.o
+ .comment       0x0000000000000033       0x34 ./core/ft245rom.o
+ .comment       0x0000000000000033       0x34 ./core/ringbuf.o
+
+.debug_loc      0x0000000000000000     0x3bda
+ .debug_loc     0x0000000000000000       0x6e ./src/USBUsr/usb_endp.o
+ .debug_loc     0x000000000000006e       0x42 ./src/USBUsr/usb_istr.o
+ .debug_loc     0x00000000000000b0      0x1e7 ./src/USBUsr/usb_prop.o
+ .debug_loc     0x0000000000000297      0x120 ./src/USBUsr/usb_pwr.o
+ .debug_loc     0x00000000000003b7      0x9a6 ./src/USBLib/usb_core.o
+ .debug_loc     0x0000000000000d5d       0xce ./src/USBLib/usb_int.o
+ .debug_loc     0x0000000000000e2b      0x19f ./src/USBLib/usb_mem.o
+ .debug_loc     0x0000000000000fca      0xd5d ./src/USBLib/usb_regs.o
+ .debug_loc     0x0000000000001d27       0xcf ./src/USBLib/usb_sil.o
+ .debug_loc     0x0000000000001df6       0xf9 ./src/Startup/system_ch32v20x.o
+ .debug_loc     0x0000000000001eef      0x1a2 ./src/Peripheral/ch32v20x_exti.o
+ .debug_loc     0x0000000000002091      0x97c ./src/Peripheral/ch32v20x_gpio.o
+ .debug_loc     0x0000000000002a0d      0x243 ./src/Peripheral/ch32v20x_misc.o
+ .debug_loc     0x0000000000002c50      0x7cc ./src/Peripheral/ch32v20x_rcc.o
+ .debug_loc     0x000000000000341c      0x195 ./src/blaster_port.o
+ .debug_loc     0x00000000000035b1       0x14 ./src/main.o
+ .debug_loc     0x00000000000035c5       0x91 ./core/blaster.o
+ .debug_loc     0x0000000000003656      0x3dd ./core/ft245rom.o
+ .debug_loc     0x0000000000003a33      0x1a7 ./core/ringbuf.o
+
+.debug_ranges   0x0000000000000000      0x828
+ .debug_ranges  0x0000000000000000       0x28 ./src/USBUsr/usb_endp.o
+ .debug_ranges  0x0000000000000028       0x10 ./src/USBUsr/usb_istr.o
+ .debug_ranges  0x0000000000000038       0x88 ./src/USBUsr/usb_prop.o
+ .debug_ranges  0x00000000000000c0       0x40 ./src/USBUsr/usb_pwr.o
+ .debug_ranges  0x0000000000000100       0xf8 ./src/USBLib/usb_core.o
+ .debug_ranges  0x00000000000001f8       0x10 ./src/USBLib/usb_init.o
+ .debug_ranges  0x0000000000000208       0x18 ./src/USBLib/usb_int.o
+ .debug_ranges  0x0000000000000220       0x18 ./src/USBLib/usb_mem.o
+ .debug_ranges  0x0000000000000238      0x250 ./src/USBLib/usb_regs.o
+ .debug_ranges  0x0000000000000488       0x20 ./src/USBLib/usb_sil.o
+ .debug_ranges  0x00000000000004a8       0x28 ./src/Startup/startup_ch32v20x_D6.o
+ .debug_ranges  0x00000000000004d0       0x18 ./src/Startup/system_ch32v20x.o
+ .debug_ranges  0x00000000000004e8       0x48 ./src/Peripheral/ch32v20x_exti.o
+ .debug_ranges  0x0000000000000530       0x98 ./src/Peripheral/ch32v20x_gpio.o
+ .debug_ranges  0x00000000000005c8       0x18 ./src/Peripheral/ch32v20x_misc.o
+ .debug_ranges  0x00000000000005e0      0x118 ./src/Peripheral/ch32v20x_rcc.o
+ .debug_ranges  0x00000000000006f8       0x30 ./src/blaster_port.o
+ .debug_ranges  0x0000000000000728       0x40 ./src/main.o
+ .debug_ranges  0x0000000000000768       0x68 ./core/blaster.o
+ .debug_ranges  0x00000000000007d0       0x20 ./core/ft245rom.o
+ .debug_ranges  0x00000000000007f0       0x38 ./core/ringbuf.o
+
+.debug_frame    0x0000000000000000     0x10c4
+ .debug_frame   0x0000000000000000       0x74 ./src/USBUsr/usb_endp.o
+ .debug_frame   0x0000000000000074       0x34 ./src/USBUsr/usb_istr.o
+ .debug_frame   0x00000000000000a8      0x134 ./src/USBUsr/usb_prop.o
+ .debug_frame   0x00000000000001dc       0xa0 ./src/USBUsr/usb_pwr.o
+ .debug_frame   0x000000000000027c      0x1ec ./src/USBLib/usb_core.o
+ .debug_frame   0x0000000000000468       0x2c ./src/USBLib/usb_init.o
+ .debug_frame   0x0000000000000494       0x74 ./src/USBLib/usb_int.o
+ .debug_frame   0x0000000000000508       0x30 ./src/USBLib/usb_mem.o
+ .debug_frame   0x0000000000000538      0x3c0 ./src/USBLib/usb_regs.o
+ .debug_frame   0x00000000000008f8       0x68 ./src/USBLib/usb_sil.o
+ .debug_frame   0x0000000000000960       0x30 ./src/Startup/system_ch32v20x.o
+ .debug_frame   0x0000000000000990       0x90 ./src/Peripheral/ch32v20x_exti.o
+ .debug_frame   0x0000000000000a20      0x148 ./src/Peripheral/ch32v20x_gpio.o
+ .debug_frame   0x0000000000000b68       0x30 ./src/Peripheral/ch32v20x_misc.o
+ .debug_frame   0x0000000000000b98      0x244 ./src/Peripheral/ch32v20x_rcc.o
+ .debug_frame   0x0000000000000ddc       0xc0 ./src/blaster_port.o
+ .debug_frame   0x0000000000000e9c       0xa0 ./src/main.o
+ .debug_frame   0x0000000000000f3c       0x5c ./core/blaster.o
+ .debug_frame   0x0000000000000f98       0x58 ./core/ft245rom.o
+ .debug_frame   0x0000000000000ff0       0xb4 ./core/ringbuf.o
+ .debug_frame   0x00000000000010a4       0x20 c:/programs/mrstudio/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32\libg_nano.a(lib_a-memcpy.o)

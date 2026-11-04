@@ -2,9 +2,13 @@
 .settings/
 /*/obj/*
 !/*/obj/*.hex
+!/*/obj/*.lst
+!/*/obj/*.map
 
 /*/out/*
 !/*/out/*.hex
+!/*/out/*.dis
+!/*/out/*.map
 *.uvguix.*
 JLinkLog.txt
 JLinkSettings.ini
@@ -21,7 +25,6 @@ EventRecorderStub.scvd
 
 # Linker output
 *.ilk
-*.map
 *.exp
 
 # Precompiled Headers
