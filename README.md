@@ -16,7 +16,7 @@ Blaster based on Artery AT32F425 (support crystal-less USB), supports JTAG only.
 
 Sch & PCB: [https://oshwhub.com/xivn1987/Blaster](https://oshwhub.com/xivn1987/Blaster)
 
-## Blaster-CH32V203 (not ready)
+## Blaster-CH32V203
 Blaster based on WCH CH32V203 (support crystal-less USB), supports JTAG only.
 
 ### Pin map

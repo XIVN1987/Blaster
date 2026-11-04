@@ -8,24 +8,28 @@
  * SPDX-License-Identifier: Apache-2.0
  *******************************************************************************/
 #include "usb_lib.h"
-
+#include <string.h>
 
 extern volatile bool g_blaster_rx_req;
 extern volatile bool g_blaster_tx_ready;
 
+static uint8_t Recv_buf[64] __attribute__((aligned(4)));
+static volatile uint8_t Recv_len = 0;
 
 void EP2_OUT_Callback(void)
 {
+    Recv_len = USB_SIL_Read(ENDP2, Recv_buf);
+
     g_blaster_rx_req = TRUE;
 }
 
 uint8_t blaster_usbrecv_hw(uint8_t * recv_buf)
 {
-    uint8_t len = USB_SIL_Read(ENDP2, recv_buf);
+    memcpy(recv_buf, Recv_buf, Recv_len);
 
     SetEPRxValid(ENDP2);
 
-    return len;
+    return Recv_len;
 }
 
 
